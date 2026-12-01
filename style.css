@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif;
+}
+
+.prose-tally p { margin: 0.4rem 0; }
+.prose-tally ul { list-style: disc; padding-left: 1.35rem; margin: 0.4rem 0; }
+.prose-tally ol { list-style: decimal; padding-left: 1.35rem; margin: 0.4rem 0; }
+.prose-tally li { margin: 0.2rem 0; }
+
+.prose-tally .tw {
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+}
+
+.prose-tally table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 420px;
+  font-size: 0.85rem;
+}
+
+.prose-tally th,
+.prose-tally td {
+  border: 1px solid #e2e8f0;
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose-tally th {
+  background: #f1f5f9;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.prose-tally .callout {
+  background: #f8fafc;
+  border-left: 4px solid #4f46e5;
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.75rem 1rem;
+  margin: 0.65rem 0;
+}
+
+.prose-tally .callout .ct {
+  display: block;
+  color: #3730a3;
+  margin-bottom: 0.3rem;
+  font-weight: 700;
+}
+
+.prose-tally h3,
+.prose-tally h4 {
+  font-weight: 700;
+  color: #0f172a;
+  margin-top: 0.85rem;
+  margin-bottom: 0.35rem;
+}
+
+.prose-tally code {
+  background: #f1f5f9;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+
+mark {
+  background: #fde047;
+  color: #0f172a;
+  padding: 0 2px;
+  border-radius: 2px;
+}
